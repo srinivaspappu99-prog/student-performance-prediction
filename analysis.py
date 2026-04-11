@@ -27,8 +27,7 @@ print("=" * 60)
 print("  STUDENT PERFORMANCE PREDICTION - FULL ANALYSIS")
 print("=" * 60)
 
-df = pd.read_csv(r"C:\Users\Pallavi\Downloads\1 Month All Project-20260407T104202Z-3-001\1 Month All Project\Major Project\Student Performance prediction\student_performance.csv")
-
+df = pd.read_csv("data/student_performance.csv")
 print("\n── Dataset Shape ──")
 print(f"  Rows: {df.shape[0]}  |  Columns: {df.shape[1]}")
 
